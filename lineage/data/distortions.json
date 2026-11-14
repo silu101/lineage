@@ -1,0 +1,95 @@
+[
+  {
+    "id": "standing-desks",
+    "passage": "Among 1,200 office workers, standing desks were associated with a 9% drop in reported back pain after six months.",
+    "variants": {
+      "faithful": "Standing desks were associated with 9% less back pain among office workers after six months.",
+      "number": "Standing desks were associated with 25% less back pain among office workers after six months.",
+      "hedge": "Standing desks gave office workers 9% less back pain after six months.",
+      "causal": "Standing desks reduce back pain by 9% in office workers after six months.",
+      "contradicts": "Standing desks were not associated with any change in back pain among office workers.",
+      "unrelated": "Office workers who cycle to work take fewer sick days."
+    }
+  },
+  {
+    "id": "fibre-mice",
+    "passage": "In mice, a high-fibre diet may slow the growth of bowel tumours by up to 40%.",
+    "variants": {
+      "faithful": "In mice, a high-fibre diet may slow bowel tumour growth by up to 40%.",
+      "number": "In mice, a high-fibre diet may slow bowel tumour growth by up to 70%.",
+      "hedge": "In mice, a high-fibre diet slows bowel tumour growth by 40%.",
+      "scope": "A high-fibre diet may slow bowel tumour growth by up to 40%.",
+      "contradicts": "In mice, a high-fibre diet did not slow bowel tumour growth.",
+      "unrelated": "In mice, regular exercise improved memory scores."
+    }
+  },
+  {
+    "id": "reminder-app",
+    "passage": "Among patients over 65, the new reminder app was linked to 15% fewer missed medication doses.",
+    "variants": {
+      "faithful": "In patients over 65, the reminder app was linked to 15% fewer missed medication doses.",
+      "number": "In patients over 65, the reminder app was linked to 50% fewer missed medication doses.",
+      "hedge": "In patients over 65, the reminder app meant 15% fewer missed medication doses.",
+      "scope": "The reminder app was linked to 15% fewer missed medication doses.",
+      "causal": "In patients over 65, the reminder app reduces missed medication doses by 15%.",
+      "contradicts": "In patients over 65, the reminder app was linked to more missed medication doses.",
+      "unrelated": "Older patients prefer paper calendars to phone apps."
+    }
+  },
+  {
+    "id": "reading-vocab",
+    "passage": "Children who read for 20 minutes a day scored 8 points higher on vocabulary tests, the survey suggests.",
+    "variants": {
+      "faithful": "The survey suggests children who read 20 minutes a day score 8 points higher on vocabulary tests.",
+      "number": "The survey suggests children who read 20 minutes a day score 15 points higher on vocabulary tests.",
+      "hedge": "Children who read 20 minutes a day score 8 points higher on vocabulary tests.",
+      "scope": "Reading 20 minutes a day raises vocabulary test scores by 8 points, the survey suggests.",
+      "contradicts": "Children who read 20 minutes a day did not score higher on vocabulary tests, the survey suggests.",
+      "unrelated": "Children who play outdoors sleep longer, the survey suggests."
+    }
+  },
+  {
+    "id": "nicotine-patches",
+    "passage": "Smokers who switched to nicotine patches were 30% more likely to quit within a year in one trial.",
+    "variants": {
+      "faithful": "In one trial, smokers using nicotine patches were 30% more likely to quit within a year.",
+      "number": "In one trial, smokers using nicotine patches were 60% more likely to quit within a year.",
+      "scope": "Nicotine patches make people 30% more likely to quit within a year.",
+      "contradicts": "In one trial, smokers using nicotine patches were not more likely to quit within a year.",
+      "unrelated": "Smokers who exercise report fewer cravings."
+    }
+  },
+  {
+    "id": "rooftop-solar",
+    "passage": "Across 3,000 households, rooftop solar panels were associated with 22% lower electricity bills in the first year.",
+    "variants": {
+      "faithful": "Rooftop solar panels were associated with 22% lower electricity bills for households in the first year.",
+      "number": "Rooftop solar panels were associated with 37% lower electricity bills for households in the first year.",
+      "hedge": "Rooftop solar panels gave households 22% lower electricity bills in the first year.",
+      "causal": "Rooftop solar panels cut household electricity bills by 22% in the first year.",
+      "contradicts": "Rooftop solar panels were associated with higher electricity bills for households in the first year.",
+      "unrelated": "Households with heat pumps use less gas in winter."
+    }
+  },
+  {
+    "id": "strength-bone",
+    "passage": "Women aged 40 to 60 who did strength training twice a week may have slightly higher bone density.",
+    "variants": {
+      "faithful": "Women aged 40 to 60 who do strength training twice a week may have slightly higher bone density.",
+      "hedge": "Women aged 40 to 60 who do strength training twice a week have higher bone density.",
+      "scope": "Doing strength training twice a week may give slightly higher bone density.",
+      "contradicts": "Women aged 40 to 60 who did strength training twice a week did not have higher bone density.",
+      "unrelated": "Women aged 40 to 60 who swim regularly sleep better."
+    }
+  },
+  {
+    "id": "bike-lanes",
+    "passage": "Cities that added protected bike lanes saw cycling trips rise by 11%, though the data cannot show the lanes caused it.",
+    "variants": {
+      "faithful": "Cycling trips rose by 11% in cities that added protected bike lanes.",
+      "number": "Cycling trips rose by 40% in cities that added protected bike lanes.",
+      "contradicts": "Cycling trips fell in cities that added protected bike lanes.",
+      "unrelated": "Cities with more buses have cleaner air."
+    }
+  }
+]

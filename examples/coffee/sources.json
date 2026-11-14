@@ -1,0 +1,6 @@
+[
+  {"id": "article", "title": "Daily Digest: Your morning coffee may be protecting your heart", "kind": "news article", "date": "2026-03-04"},
+  {"id": "report", "title": "Health Policy Forum brief: Everyday diet and heart health", "kind": "think-tank report", "date": "2025-11-12"},
+  {"id": "study", "title": "Coffee intake and heart disease: a 14-year cohort study", "kind": "observational study", "date": "2019-06-01", "is_original_data": true},
+  {"id": "guidelines", "title": "National heart-healthy eating guidelines", "kind": "official guidance", "date": "2024-02-01"}
+]

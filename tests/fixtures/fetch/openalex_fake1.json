@@ -1,0 +1,86 @@
+{
+  "id": "https://openalex.org/W0000000001",
+  "doi": "https://doi.org/10.5555/fake.1",
+  "display_name": "Electricity use of AI data centres: a national estimate",
+  "publication_date": "2026-03-15",
+  "type": "article",
+  "is_retracted": false,
+  "primary_location": {
+    "landing_page_url": "https://journal.example/articles/fake1"
+  },
+  "best_oa_location": null,
+  "open_access": {
+    "is_oa": false,
+    "oa_url": null
+  },
+  "abstract_inverted_index": {
+    "Abstract": [
+      0
+    ],
+    "We": [
+      1
+    ],
+    "estimate": [
+      2,
+      21
+    ],
+    "that": [
+      3
+    ],
+    "AI": [
+      4
+    ],
+    "data": [
+      5
+    ],
+    "centres": [
+      6
+    ],
+    "used": [
+      7
+    ],
+    "between": [
+      8
+    ],
+    "4%": [
+      9
+    ],
+    "and": [
+      10
+    ],
+    "10%": [
+      11
+    ],
+    "of": [
+      12,
+      22
+    ],
+    "national": [
+      13
+    ],
+    "electricity": [
+      14
+    ],
+    "demand": [
+      15
+    ],
+    "in": [
+      16
+    ],
+    "2025,": [
+      17
+    ],
+    "with": [
+      18
+    ],
+    "a": [
+      19
+    ],
+    "central": [
+      20
+    ],
+    "6%.": [
+      23
+    ]
+  }
+}

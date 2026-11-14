@@ -1,0 +1,21 @@
+[project]
+name = "lineage"
+version = "0.1.0"
+description = "Claim family trees: trace a claim back through its sources and flag where it drifted."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.optional-dependencies]
+llm = ["anthropic"]
+web = ["trafilatura"]
+pdf = ["pypdf"]
+ocr = ["pillow", "pytesseract"]
+dev = ["pytest"]
+
+[project.scripts]
+lineage = "lineage.cli:main"
+
+[tool.setuptools.package-data]
+lineage = ["data/*.json"]

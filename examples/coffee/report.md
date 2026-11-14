@@ -1,0 +1,1 @@
+Small daily habits shape long-term heart health. Coffee drinking may lower heart disease risk by up to 30% in some groups [@study]. Evidence on tea is more mixed. Policymakers should treat these findings as early signals rather than settled advice.

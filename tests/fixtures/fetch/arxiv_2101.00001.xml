@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Fictional test entry in the arXiv API's Atom format. -->
+<feed xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <title>arXiv Query: id_list=2101.00001v2</title>
+  <entry>
+    <id>http://arxiv.org/abs/2101.00001v2</id>
+    <title>Where the Watts Go:
+      Cooling in Large Training Clusters</title>
+    <published>2021-01-04T10:00:00Z</published>
+    <summary>We measure power draw in five large training clusters. Cooling
+      accounted for 18% to 31% of total power, depending on climate.</summary>
+    <link href="https://arxiv.org/pdf/2101.00001v2" rel="related" type="application/pdf" title="pdf"/>
+  </entry>
+</feed>

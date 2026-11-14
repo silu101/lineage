@@ -1,0 +1,1 @@
+We followed 8,200 men aged over 50 for 14 years. Drinking two or more cups of coffee a day was associated with a 12% lower risk of heart disease (range 4–30% across subgroups). Because this was an observational study, we cannot conclude that coffee causes the lower risk. Results may not apply to women or younger adults.

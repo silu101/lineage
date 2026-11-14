@@ -1,0 +1,17 @@
+{
+  "_source": "Anthropic first-party API list prices in US$ per million tokens, from Anthropic's model table as cached on 2026-11-03. Check https://www.anthropic.com/pricing before relying on totals; edit this file or point LINEAGE_PRICES at your own copy.",
+  "_notes": "cache_write is charged at 1.25x input (5-minute cache) and cache_read at 0.1x input unless given here. long_context applies to the whole request when its input exceeds 'above' tokens.",
+  "models": {
+    "claude-fable-5-2": {"input": 8.0, "output": 40.0, "cache_read": 0.2},
+    "claude-opus-5-5": {"input": 4.0, "output": 20.0, "cache_read": 0.2},
+    "claude-opus-5": {"input": 5.0, "output": 25.0},
+    "claude-sonnet-5-5": {"input": 2.0, "output": 10.0, "cache_read": 0.1},
+    "claude-sonnet-5": {"input": 2.0, "output": 10.0},
+    "claude-haiku-5-5": {"input": 0.1, "output": 0.5,
+                         "long_context": {"above": 100000, "input": 0.5, "output": 2.5}}
+  },
+  "per_call": {
+    "_comment": "Models billed per call rather than per token (e.g. a classifier). Jev's price is unknown until its docs arrive.",
+    "jev": null
+  }
+}
