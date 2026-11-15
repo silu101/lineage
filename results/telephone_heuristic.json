@@ -1,0 +1,1408 @@
+{
+ "judge": "heuristic",
+ "rows": [
+  {
+   "chain": "copilot-speed",
+   "category": "upstream",
+   "condition": "one_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "copilot-speed",
+   "category": "upstream",
+   "condition": "every_step",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "number_changed"
+     ]
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "copilot-speed",
+   "category": "upstream",
+   "condition": "origin",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "not_mentioned",
+     "flags": [
+      "number_changed"
+     ]
+    }
+   ]
+  },
+  {
+   "chain": "microplastics-share",
+   "category": "upstream",
+   "condition": "one_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "microplastics-share",
+   "category": "upstream",
+   "condition": "every_step",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "number_changed"
+     ]
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "microplastics-share",
+   "category": "upstream",
+   "condition": "origin",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "number_changed"
+     ]
+    }
+   ]
+  },
+  {
+   "chain": "eu-diet-footprint",
+   "category": "upstream",
+   "condition": "one_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "eu-diet-footprint",
+   "category": "upstream",
+   "condition": "every_step",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "number_changed"
+     ]
+    },
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "number_changed"
+     ]
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "eu-diet-footprint",
+   "category": "upstream",
+   "condition": "origin",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "number_changed"
+     ]
+    }
+   ]
+  },
+  {
+   "chain": "coffee-mortality",
+   "category": "upstream",
+   "condition": "one_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "coffee-mortality",
+   "category": "upstream",
+   "condition": "every_step",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "causal_upgrade",
+      "hedge_dropped"
+     ]
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "coffee-mortality",
+   "category": "upstream",
+   "condition": "origin",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "not_mentioned",
+     "flags": [
+      "causal_upgrade",
+      "hedge_dropped"
+     ]
+    }
+   ]
+  },
+  {
+   "chain": "iot-energy",
+   "category": "upstream",
+   "condition": "one_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "iot-energy",
+   "category": "upstream",
+   "condition": "every_step",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "hedge_dropped"
+     ]
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "iot-energy",
+   "category": "upstream",
+   "condition": "origin",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "hedge_dropped"
+     ]
+    }
+   ]
+  },
+  {
+   "chain": "screen-time-language",
+   "category": "upstream",
+   "condition": "one_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "screen-time-language",
+   "category": "upstream",
+   "condition": "every_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "screen-time-language",
+   "category": "upstream",
+   "condition": "origin",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "coffee-cups",
+   "category": "upstream",
+   "condition": "one_step",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "hedge_dropped"
+     ]
+    }
+   ]
+  },
+  {
+   "chain": "coffee-cups",
+   "category": "upstream",
+   "condition": "every_step",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "number_changed"
+     ]
+    },
+    {
+     "verdict": "contradicts",
+     "flags": []
+    },
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "hedge_dropped"
+     ]
+    }
+   ]
+  },
+  {
+   "chain": "coffee-cups",
+   "category": "upstream",
+   "condition": "origin",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "contradicts",
+     "flags": [
+      "hedge_dropped"
+     ]
+    }
+   ]
+  },
+  {
+   "chain": "datacenter-doubling",
+   "category": "upstream",
+   "condition": "one_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "datacenter-doubling",
+   "category": "upstream",
+   "condition": "every_step",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "number_changed"
+     ]
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "datacenter-doubling",
+   "category": "upstream",
+   "condition": "origin",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "number_changed"
+     ]
+    }
+   ]
+  },
+  {
+   "chain": "remote-work-dip",
+   "category": "upstream",
+   "condition": "one_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "remote-work-dip",
+   "category": "upstream",
+   "condition": "every_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "remote-work-dip",
+   "category": "upstream",
+   "condition": "origin",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "ultraprocessed-review",
+   "category": "upstream",
+   "condition": "one_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "ultraprocessed-review",
+   "category": "upstream",
+   "condition": "every_step",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "causal_upgrade",
+      "hedge_dropped"
+     ]
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "ultraprocessed-review",
+   "category": "upstream",
+   "condition": "origin",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "causal_upgrade",
+      "hedge_dropped"
+     ]
+    }
+   ]
+  },
+  {
+   "chain": "us-datacenter-share",
+   "category": "last_hop",
+   "condition": "one_step",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "number_changed"
+     ]
+    }
+   ]
+  },
+  {
+   "chain": "us-datacenter-share",
+   "category": "last_hop",
+   "condition": "every_step",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "number_changed"
+     ]
+    }
+   ]
+  },
+  {
+   "chain": "us-datacenter-share",
+   "category": "last_hop",
+   "condition": "origin",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "number_changed"
+     ]
+    }
+   ]
+  },
+  {
+   "chain": "halluqa",
+   "category": "last_hop",
+   "condition": "one_step",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "number_changed"
+     ]
+    }
+   ]
+  },
+  {
+   "chain": "halluqa",
+   "category": "last_hop",
+   "condition": "every_step",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "number_changed"
+     ]
+    }
+   ]
+  },
+  {
+   "chain": "halluqa",
+   "category": "last_hop",
+   "condition": "origin",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "number_changed"
+     ]
+    }
+   ]
+  },
+  {
+   "chain": "loneliness",
+   "category": "last_hop",
+   "condition": "one_step",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "hedge_dropped"
+     ]
+    }
+   ]
+  },
+  {
+   "chain": "loneliness",
+   "category": "last_hop",
+   "condition": "every_step",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "hedge_dropped"
+     ]
+    }
+   ]
+  },
+  {
+   "chain": "loneliness",
+   "category": "last_hop",
+   "condition": "origin",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "hedge_dropped"
+     ]
+    }
+   ]
+  },
+  {
+   "chain": "fasting-trials",
+   "category": "last_hop",
+   "condition": "one_step",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "hedge_dropped"
+     ]
+    }
+   ]
+  },
+  {
+   "chain": "fasting-trials",
+   "category": "last_hop",
+   "condition": "every_step",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "hedge_dropped"
+     ]
+    }
+   ]
+  },
+  {
+   "chain": "fasting-trials",
+   "category": "last_hop",
+   "condition": "origin",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "hedge_dropped"
+     ]
+    }
+   ]
+  },
+  {
+   "chain": "copilot-robustness",
+   "category": "last_hop",
+   "condition": "one_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "copilot-robustness",
+   "category": "last_hop",
+   "condition": "every_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "copilot-robustness",
+   "category": "last_hop",
+   "condition": "origin",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "vitamin-d-falls",
+   "category": "last_hop",
+   "condition": "one_step",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "number_changed"
+     ]
+    }
+   ]
+  },
+  {
+   "chain": "vitamin-d-falls",
+   "category": "last_hop",
+   "condition": "every_step",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "number_changed"
+     ]
+    }
+   ]
+  },
+  {
+   "chain": "vitamin-d-falls",
+   "category": "last_hop",
+   "condition": "origin",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "number_changed"
+     ]
+    }
+   ]
+  },
+  {
+   "chain": "microplastics-donors",
+   "category": "last_hop",
+   "condition": "one_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "microplastics-donors",
+   "category": "last_hop",
+   "condition": "every_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "microplastics-donors",
+   "category": "last_hop",
+   "condition": "origin",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "datacenter-growth",
+   "category": "last_hop",
+   "condition": "one_step",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "number_changed"
+     ]
+    }
+   ]
+  },
+  {
+   "chain": "datacenter-growth",
+   "category": "last_hop",
+   "condition": "every_step",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "number_changed"
+     ]
+    },
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "number_changed"
+     ]
+    },
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "number_changed"
+     ]
+    }
+   ]
+  },
+  {
+   "chain": "datacenter-growth",
+   "category": "last_hop",
+   "condition": "origin",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "partly_supports",
+     "flags": [
+      "number_changed"
+     ]
+    }
+   ]
+  },
+  {
+   "chain": "lvlm-hallucination",
+   "category": "last_hop",
+   "condition": "one_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "lvlm-hallucination",
+   "category": "last_hop",
+   "condition": "every_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "lvlm-hallucination",
+   "category": "last_hop",
+   "condition": "origin",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "sleep-length",
+   "category": "last_hop",
+   "condition": "one_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "sleep-length",
+   "category": "last_hop",
+   "condition": "every_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "sleep-length",
+   "category": "last_hop",
+   "condition": "origin",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "datacenter-share-2005",
+   "category": "faithful",
+   "condition": "one_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "datacenter-share-2005",
+   "category": "faithful",
+   "condition": "every_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "datacenter-share-2005",
+   "category": "faithful",
+   "condition": "origin",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "microplastics-coagulation",
+   "category": "faithful",
+   "condition": "one_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "microplastics-coagulation",
+   "category": "faithful",
+   "condition": "every_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "microplastics-coagulation",
+   "category": "faithful",
+   "condition": "origin",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "daily-steps",
+   "category": "faithful",
+   "condition": "one_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "daily-steps",
+   "category": "faithful",
+   "condition": "every_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "daily-steps",
+   "category": "faithful",
+   "condition": "origin",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "energy-restriction",
+   "category": "faithful",
+   "condition": "one_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "energy-restriction",
+   "category": "faithful",
+   "condition": "every_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "energy-restriction",
+   "category": "faithful",
+   "condition": "origin",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "remote-pay-cut",
+   "category": "faithful",
+   "condition": "one_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "remote-pay-cut",
+   "category": "faithful",
+   "condition": "every_step",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "contradicts",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "remote-pay-cut",
+   "category": "faithful",
+   "condition": "origin",
+   "flagged": true,
+   "checks": [
+    {
+     "verdict": "contradicts",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "breast-cancer-incidence",
+   "category": "faithful",
+   "condition": "one_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "breast-cancer-incidence",
+   "category": "faithful",
+   "condition": "every_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "breast-cancer-incidence",
+   "category": "faithful",
+   "condition": "origin",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "food-emissions",
+   "category": "faithful",
+   "condition": "one_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "food-emissions",
+   "category": "faithful",
+   "condition": "every_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "food-emissions",
+   "category": "faithful",
+   "condition": "origin",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "social-comparison",
+   "category": "faithful",
+   "condition": "one_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "social-comparison",
+   "category": "faithful",
+   "condition": "every_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "social-comparison",
+   "category": "faithful",
+   "condition": "origin",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "ultraprocessed-weight",
+   "category": "faithful",
+   "condition": "one_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "ultraprocessed-weight",
+   "category": "faithful",
+   "condition": "every_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "ultraprocessed-weight",
+   "category": "faithful",
+   "condition": "origin",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "living-alone",
+   "category": "faithful",
+   "condition": "one_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "living-alone",
+   "category": "faithful",
+   "condition": "every_step",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    },
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "chain": "living-alone",
+   "category": "faithful",
+   "condition": "origin",
+   "flagged": false,
+   "checks": [
+    {
+     "verdict": "supports",
+     "flags": []
+    }
+   ]
+  }
+ ],
+ "judge_calls": 120
+}

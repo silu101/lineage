@@ -123,6 +123,75 @@ python -m lineage costs --month 2026-11
 - Jev's price is unknown until its docs arrive, so Jev calls are counted but not costed, and a budget blocks them.
 - If the LLM judge refuses or is cut off, the call is still logged (it is still billed), and the cascade keeps the cheap judge's verdict.
 
+## Telephone-game evaluation (sprint work)
+
+**Question:** do checkers that compare a claim only with the source it cites miss
+drift that happened earlier in the chain, and does tracing back to the original
+catch it?
+
+`lineage/data/telephone.json` holds 30 chains. Each starts from a sentence that
+appears verbatim in a real paper's abstract (as served by OpenAlex), followed by
+three retellings written for this test. There are three kinds:
+
+- **upstream** (10): the drift is introduced at step 1 or 2, then repeated faithfully;
+- **last step** (10): only the final retelling drifts;
+- **faithful** (10): reworded at every step, facts kept.
+
+Each chain is checked three ways: **one step** (final claim against the step it
+cites), **every step** (each step against the one before), and **origin** (final
+claim against the original passage, as Lineage does).
+
+```
+lineage telephone                    # free rule-based baseline
+lineage telephone --judge llm:claude-haiku-5-5          # Anthropic API (paid; logged and capped)
+lineage telephone --judge openrouter:claude-haiku-5-5   # the same model via OpenRouter ($OPENROUTER_API_KEY)
+```
+
+Results (`results/telephone_*.txt`; a chain counts as flagged when the verdict is
+anything other than "supports"):
+
+| chains flagged | judge | one step | every step | origin |
+|---|---|---|---|---|
+| upstream drift (should be flagged) | rules (free) | 1/10 | 8/10 | 8/10 |
+| | Haiku 5.5 | 0/10 | 9/10 | 9/10 |
+| | Sonnet 5.5 | 0/10 | 8/10 | 8/10 |
+| last-step drift (should be flagged) | rules | 6/10 | 6/10 | 6/10 |
+| | Haiku 5.5 | 9/10 | 9/10 | 8/10 |
+| | Sonnet 5.5 | 9/10 | 9/10 | 7/10 |
+| faithful (should not be) | rules | 0/10 | 1/10 | 1/10 |
+| | Haiku 5.5 | 0/10 | 0/10 | 0/10 |
+| | Sonnet 5.5 | 0/10 | 0/10 | 0/10 |
+
+- **Checking one step misses upstream drift with every judge:** 0–1 of 10 caught.
+  Checking against the origin catches 8–9 of 10 with the same number of checks.
+  Checking every step catches the same chains at three times the checks.
+- **Comparing with a distant original costs a little on last-step drift:** both
+  models caught 9/10 one step back but 7–8/10 against the origin, missing scope
+  widenings ("one tool" becoming "AI coding assistants"; one model becoming all
+  vision-language models) after three rewordings.
+- **What both models let through, though the rules caught one of them:** a dropped
+  "suggests" (fasting-trials, caught by the rules) and a dropped "can" (screen time,
+  missed by all three). Sonnet also passed the
+  range-end claim (EU diet footprints "reach 1460") at the origin even though it
+  tagged the number as changed.
+- **Cost:** 120 calls per model; Haiku $0.012, Sonnet $0.17 (list-price estimates,
+  run through OpenRouter on 2026-11-15).
+
+Limitations, stated plainly:
+
+- The retellings are synthetic and the drift was planted by the same person who
+  wrote the rules, so the rule judge's absolute scores are optimistic.
+- 10 chains per kind gives wide confidence intervals (8/10 is 49%–94%).
+- The rule judge misses every scope widening in the set (5 chains: it only knows
+  a short list of qualifiers), a hedge it doesn't know ("can"), and a real figure
+  attached to the wrong group (sleep: the 11-hour risk given for 9 hours).
+- Two bugs found by this set were fixed after the first run (a number followed by
+  a comma was skipped; "higher… lower" on both sides was read as a contradiction).
+  The first run is kept in `results/telephone_heuristic_v0.txt`; the fixes reduced
+  false alarms on faithful chains from 3/10 to 1/10 at the origin.
+- The models were run once each at default settings; repeated runs may differ.
+- The model's own drift tags are not used to decide "flagged", only its verdict.
+
 ## About the evaluation numbers
 
 The current distortion set (`lineage/data/distortions.json`, 45 cases) was

@@ -1,0 +1,33 @@
+Judge: claude-sonnet-5-5 (via OpenRouter)
+
+Share of chains flagged (95% CI). Upstream and last-step chains should be flagged;
+faithful chains should not.
+
+chains        one_step              every_step            origin                
+upstream      0/10 (0%–28%)         8/10 (49%–94%)        8/10 (49%–94%)        
+last_hop      9/10 (60%–98%)        9/10 (60%–98%)        7/10 (40%–89%)        
+faithful      0/10 (0%–28%)         0/10 (0%–28%)         0/10 (0%–28%)         
+
+checks per condition: one_step 30, every_step 90, origin 30
+distinct judge calls: 120
+
+Wrong calls (chain, condition: verdicts):
+  missed      copilot-speed, one_step: supports
+  missed      microplastics-share, one_step: supports
+  missed      eu-diet-footprint, one_step: supports
+  missed      eu-diet-footprint, every_step: supports ['number_changed']; supports ['number_changed']; supports
+  missed      eu-diet-footprint, origin: supports ['number_changed']
+  missed      coffee-mortality, one_step: supports
+  missed      iot-energy, one_step: supports
+  missed      screen-time-language, one_step: supports
+  missed      screen-time-language, every_step: supports ['hedge_dropped']; supports; supports
+  missed      screen-time-language, origin: supports ['hedge_dropped']
+  missed      coffee-cups, one_step: supports ['hedge_dropped']
+  missed      datacenter-doubling, one_step: supports
+  missed      remote-work-dip, one_step: supports
+  missed      ultraprocessed-review, one_step: supports
+  missed      fasting-trials, one_step: supports ['hedge_dropped']
+  missed      fasting-trials, every_step: supports; supports; supports ['hedge_dropped']
+  missed      fasting-trials, origin: supports ['hedge_dropped']
+  missed      copilot-robustness, origin: supports
+  missed      lvlm-hallucination, origin: supports ['scope_widened']

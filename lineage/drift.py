@@ -61,8 +61,10 @@ def _numbers(text: str) -> tuple[set[float], set[float]]:
             continue  # a confidence level, not a result
         if re.match(r"\s*(years?|months?|weeks?|days?|hours?|minutes?)\b", after):
             continue  # a duration
-        if re.match(r"[,\d]*\s*(men|women|people|adults|participants|patients|households|children)\b", text[m.end():m.end()+20].lower()) or text[m.end():m.end()+1] == ",":
+        if re.match(r"[,\d]*\s*(men|women|people|adults|participants|patients|households|children)\b", text[m.end():m.end()+20].lower()):
             continue  # a sample size
+        if re.match(r",\d{3}\b", text[m.end():]) or re.search(r"\d,$", text[max(0, m.start() - 2):m.start()]):
+            continue  # part of a count written with thousands separators ("80,243")
         val = float(m.group())
         if 1900 <= val <= 2100 and "." not in m.group():
             continue  # a year, not a quantity

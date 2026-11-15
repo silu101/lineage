@@ -58,9 +58,14 @@ def _contradicts(claim: str, passage: str) -> bool:
     if bool(_NEG.search(claim)) != bool(_NEG.search(passage)):
         return True
     c, p = claim.lower(), passage.lower()
+    def n(word, text):
+        return len(re.findall(rf"\b{word}\b", text))
+
+    # The claim uses a word more often than the passage while the passage uses its
+    # opposite more often than the claim. "Higher steps, lower mortality" on both
+    # sides is agreement; "higher ... higher" against "higher ... lower" is not.
     return any(
-        (re.search(rf"\b{a}\b", c) and re.search(rf"\b{b}\b", p))
-        or (re.search(rf"\b{b}\b", c) and re.search(rf"\b{a}\b", p))
+        (n(a, c) > n(a, p) and n(b, p) > n(b, c)) or (n(b, c) > n(b, p) and n(a, p) > n(a, c))
         for a, b in _OPPOSITES
     )
 

@@ -1,0 +1,41 @@
+Judge: heuristic
+
+Share of chains flagged (95% CI). Upstream and last-step chains should be flagged;
+faithful chains should not.
+
+chains        one_step              every_step            origin                
+upstream      1/10 (2%–40%)         8/10 (49%–94%)        8/10 (49%–94%)        
+last_hop      6/10 (31%–83%)        6/10 (31%–83%)        6/10 (31%–83%)        
+faithful      0/10 (0%–28%)         1/10 (2%–40%)         1/10 (2%–40%)         
+
+checks per condition: one_step 30, every_step 90, origin 30
+distinct judge calls: 120
+
+Wrong calls (chain, condition: verdicts):
+  missed      copilot-speed, one_step: supports
+  missed      microplastics-share, one_step: supports
+  missed      eu-diet-footprint, one_step: supports
+  missed      coffee-mortality, one_step: supports
+  missed      iot-energy, one_step: supports
+  missed      screen-time-language, one_step: supports
+  missed      screen-time-language, every_step: supports; supports; supports
+  missed      screen-time-language, origin: supports
+  missed      datacenter-doubling, one_step: supports
+  missed      remote-work-dip, one_step: supports
+  missed      remote-work-dip, every_step: supports; supports; supports
+  missed      remote-work-dip, origin: supports
+  missed      ultraprocessed-review, one_step: supports
+  missed      copilot-robustness, one_step: supports
+  missed      copilot-robustness, every_step: supports; supports; supports
+  missed      copilot-robustness, origin: supports
+  missed      microplastics-donors, one_step: supports
+  missed      microplastics-donors, every_step: supports; supports; supports
+  missed      microplastics-donors, origin: supports
+  missed      lvlm-hallucination, one_step: supports
+  missed      lvlm-hallucination, every_step: supports; supports; supports
+  missed      lvlm-hallucination, origin: supports
+  missed      sleep-length, one_step: supports
+  missed      sleep-length, every_step: supports; supports; supports
+  missed      sleep-length, origin: supports
+  false alarm remote-pay-cut, every_step: contradicts; supports; supports
+  false alarm remote-pay-cut, origin: contradicts

@@ -159,6 +159,47 @@ cascade judges, JSON export, planted-distortion evaluation, 9 tests. See README.
 
 ## Sprint work (13–15 November 2026)
 
+### 2026-11-15 — Telephone-game evaluation
+
+Question: does checking a claim only against the source it cites miss drift from
+earlier in the chain, and does tracing to the original catch it?
+
+- `lineage/data/telephone.json`: 30 chains (10 upstream drift, 10 last-step drift,
+  10 faithful). Source sentences are verbatim from 25 real papers' abstracts
+  (OpenAlex, fetched today; the builder `examples/telephone/build_chains.py` checks
+  each one). The three retellings per chain are synthetic, written for this test.
+- `lineage/telephone.py` + `lineage telephone`: runs any judge under three
+  conditions (one step, every step, origin) and reports flag rates with Wilson
+  intervals and every wrong call.
+- Free rule-based baseline: upstream drift caught 1/10 one step, 8/10 at the origin,
+  8/10 every step (3x the checks). Last-step drift 6/10 in all conditions. Faithful
+  chains wrongly flagged: 0/10 one step, 1/10 every step and origin.
+- Bugs found and fixed by this set: a number followed by a comma ("HR = 1.48,") was
+  skipped as a sample size; "higher… lower" on both sides was read as a
+  contradiction (now compares word counts). First-run results kept in
+  `results/telephone_heuristic_v0.txt` (faithful false alarms 3/10 at the origin).
+  The older distortion set still scores 44/45.
+- Weaknesses: the rule judge misses all 5 scope widenings, the hedge "can", and a
+  figure attached to the wrong group; one faithful chain still false-alarms because
+  the source sentence contains an unrelated negation. Labels are by construction;
+  the same person wrote the rules and the chains.
+- Tests: 7 new (88 in total).
+- Model judges (run through OpenRouter; new `lineage/openrouter.py` adapts it to the
+  judge's client interface with only the standard library; `--judge
+  openrouter:<model>` and `--judge llm:<model>`; 2 new tests, 90 in total):
+  - Upstream drift: Haiku 5.5 0/10 one step, 9/10 every step and origin; Sonnet 5.5
+    0/10, 8/10, 8/10.
+  - Last-step drift: Haiku 9/10, 9/10, 8/10; Sonnet 9/10, 9/10, 7/10. Misses at the
+    origin are scope widenings after three rewordings.
+  - Faithful chains: no false alarms from either model in any condition.
+  - Both models passed a dropped "suggests" (the rules caught it) and a dropped "can"
+    (all three missed it);
+    Sonnet passed the EU range-end claim at the origin.
+  - Cost: 240 calls, $0.19 estimated (Haiku $0.012, Sonnet $0.17), cap was $2.
+  - One run per model; flagged means verdict other than "supports".
+- Packaging: `pyproject.toml` now lists only the `lineage` package (the new
+  `results/` folder broke installs).
+
 ### 2026-11-14 — OCR testing material and fixes
 
 - `examples/media/make_demo.py`: builds a fictional 3-slide carousel and a 9-second video

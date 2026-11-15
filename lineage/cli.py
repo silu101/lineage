@@ -18,6 +18,13 @@ def make_judge(name: str):
         return HeuristicJudge()
     if name == "llm":
         return LLMJudge()
+    if name.startswith("openrouter:"):  # e.g. openrouter:claude-haiku-5-5
+        from .openrouter import OpenRouterClient
+        model = name.split(":", 1)[1]
+        return LLMJudge(model=model, name=f"{model} (via OpenRouter)", client=OpenRouterClient())
+    if name.startswith("llm:"):  # a specific model, e.g. llm:claude-haiku-5-5
+        model = name.split(":", 1)[1]
+        return LLMJudge(model=model, name=model)
     if name == "jev":
         return ClassifierJudge(JevClient(), name="jev")
     if name == "cascade":
@@ -61,7 +68,11 @@ def main(argv=None):
     e = sub.add_parser("eval", help="planted-distortion evaluation")
     e.add_argument("--judge", default="heuristic")
 
-    for p in (t, d, e):
+    tg = sub.add_parser("telephone", help="telephone-game evaluation: one-step checking vs tracing to the origin")
+    tg.add_argument("--judge", default="heuristic")
+    tg.add_argument("--out", help="also write every judgement to this JSON file")
+
+    for p in (t, d, e, tg):
         g = p.add_argument_group("model calls and spending")
         g.add_argument("--budget", type=float, help="stop before this run spends more than this many US$ "
                        "(default $LINEAGE_BUDGET_USD)")
@@ -110,6 +121,10 @@ def _run(a) -> int:
     if a.cmd == "eval":
         from .eval import run
         print(run(make_judge(a.judge)))
+        return 0
+    if a.cmd == "telephone":
+        from .telephone import run as run_telephone
+        print(run_telephone(make_judge(a.judge), a.out))
         return 0
 
     media = not _is_url(a.corpus) and _is_media(a.corpus)

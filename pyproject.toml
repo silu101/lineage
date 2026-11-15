@@ -19,3 +19,6 @@ lineage = "lineage.cli:main"
 
 [tool.setuptools.package-data]
 lineage = ["data/*.json"]
+
+[tool.setuptools.packages.find]
+include = ["lineage*"]
