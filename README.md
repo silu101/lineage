@@ -46,7 +46,7 @@ Works with network access (`lineage/fetch/`, standard library only; optional ext
 - **Local cache** (`~/.cache/lineage`, or `$LINEAGE_CACHE_DIR`) so each source is fetched once; 404s and blocked pages are remembered, network errors are retried.
 - Polite by default: robots.txt respected for web pages, including Crawl-delay (arxiv.org asks for 15 s, so a first fetch of an arXiv paper is slow), at least 1 s between requests to the same host, one retry on rate limiting. No browser disguise: sites that block automated clients (e.g. iea.org returns 403) are reported as inaccessible.
 
-Known weaknesses from live tests (Nov 11), see `SPRINT_LOG.md` for details:
+Known weaknesses from live tests (Nov 11), see `CHANGELOG.md` for details:
 - The heuristic judge decides by word overlap, so a claim matched to the right table row still gets `not_mentioned` (the row shares the number but few words). An LLM or classifier judge is needed for these.
 - A number the article *calculated* from the source (e.g. "about 25% of TDP" from 1664 W ÷ 16 GPUs ÷ 400 W) has no verdict of its own.
 - Compound sentences are judged as one claim unless `--extract llm` is used.
@@ -123,7 +123,7 @@ python -m lineage costs --month 2026-11
 - Jev's price is unknown until its docs arrive, so Jev calls are counted but not costed, and a budget blocks them.
 - If the LLM judge refuses or is cut off, the call is still logged (it is still billed), and the cascade keeps the cheap judge's verdict.
 
-## Telephone-game evaluation (sprint work)
+## Telephone-game evaluation
 
 **Question:** do checkers that compare a claim only with the source it cites miss
 drift that happened earlier in the chain, and does tracing back to the original
@@ -228,13 +228,6 @@ lineage/
 examples/coffee fictional demo corpus
 tests/          offline tests; fetch tests use saved fictional responses
 ```
-
-## Pre-existing work notice (Apart AI x Epistemics sprint)
-
-All code written before **13 November 2026** counts as pre-existing work for
-the sprint (13–15 November 2026). That includes v0.1 and the fetchers added
-on 11 November. `SPRINT_LOG.md` lists every change with its date, so
-pre-existing work and sprint work can be told apart.
 
 ## Licence
 
